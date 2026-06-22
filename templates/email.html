@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="email-container">
+
+    <div class="evidence-header">
+        📧 EMAIL EVIDENCE
+    </div>
+
+    <div class="email-card">
+
+        <p><strong>From:</strong> hr-finance@companny.com</p>
+
+        <p><strong>To:</strong> rahul.nair@company.com</p>
+
+        <p><strong>Subject:</strong> Salary Revision 2026</p>
+
+        <p><strong>Date:</strong> 22 June 2026</p>
+
+        <p>
+    <strong>Attachment:</strong>
+
+    <a href="/attachment" class="attachment-link">
+        📦 salary_update.zip
+    </a>
+
+</p>
+    </div>
+
+    <div class="message-box">
+
+        <h3>Email Content</h3>
+
+        <p>
+            Dear Employee,
+        </p>
+
+        <p>
+            Please review the attached salary revision
+            document and complete verification before
+            5 PM today.
+        </p>
+
+        <p>
+            Failure to complete verification may
+            affect payroll processing.
+        </p>
+
+        <p>
+            Regards,<br>
+            Finance Department
+        </p>
+
+    </div>
+
+    <div class="notes-box">
+
+        <h3>📌 Investigator Notes</h3>
+
+        <ul>
+
+            <li>□ Check sender domain</li>
+
+            <li>□ Check attachment type</li>
+
+            <li>□ Look for phishing indicators</li>
+
+        </ul>
+
+    </div>
+
+    <a href="/laptop">
+
+        <button class="start-btn">
+
+            💻 Examine Employee Laptop
+
+        </button>
+
+    </a>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="case-card">
+
+    <div class="case-tag">
+        🚨 ACTIVE CASE
+    </div>
+
+    <h1>CASE FILE #001</h1>
+
+    <h2>The Phantom Email</h2>
+
+    <div class="info-box">
+
+        <p><strong>Victim:</strong> Rahul Nair</p>
+
+        <p><strong>Department:</strong> Finance</p>
+
+        <p><strong>Date Reported:</strong> 22 June 2026</p>
+
+    </div>
+
+    <div class="incident-box">
+
+        <h3>Incident Summary</h3>
+
+        <p>
+            Employee reported suspicious account activity
+            after opening an email attachment claiming to
+            contain salary revision details.
+        </p>
+
+    </div>
+
+    <div class="evidence-box">
+
+        <h3>Evidence Available</h3>
+
+        <div class="evidence-grid">
+
+            <div class="evidence-item">
+                📧 Email Evidence
+            </div>
+
+            <div class="evidence-item">
+                💻 Employee Laptop
+            </div>
+
+            <div class="evidence-item">
+                🌐 Browser Logs
+            </div>
+
+        </div>
+
+    </div>
+
+    <a href="/evidence">
+        <button class="start-btn">
+            🔍 Begin Investigation
+        </button>
+    </a>
+
+</div>
+
+{% endblock %}

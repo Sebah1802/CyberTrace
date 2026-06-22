@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="locker-container">
+
+    <h1 class="locker-title">
+        🔒 Evidence Locker
+    </h1>
+
+    <p class="locker-subtitle">
+        Select evidence to begin your investigation.
+    </p>
+
+    <div class="evidence-grid">
+
+        <a href="/email" class="evidence-card email-card">
+
+            <div class="evidence-icon">
+                📧
+            </div>
+
+            <h2>Suspicious Email</h2>
+
+            <p>Status: Unexamined</p>
+
+        </a>
+
+        <a href="/laptop" class="evidence-card laptop-card">
+
+            <div class="evidence-icon">
+                💻
+            </div>
+
+            <h2>Employee Laptop</h2>
+
+            <p>Status: Unexamined</p>
+
+        </a>
+
+        <a href="/browser" class="evidence-card browser-card">
+
+            <div class="evidence-icon">
+                🌐
+            </div>
+
+            <h2>Browser Logs</h2>
+
+            <p>Status: Unexamined</p>
+
+        </a>
+
+    </div>
+
+    <div class="notes-panel">
+
+        <h3>📌 Investigation Notes</h3>
+
+        <ul>
+
+            <li>□ Identify sender</li>
+
+            <li>□ Examine attachment</li>
+
+            <li>□ Review browser activity</li>
+
+            <li>□ Build attack timeline</li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+{% endblock %}

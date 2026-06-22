@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="case-card">
+
+    <h1>📦 Extracted ZIP Archive</h1>
+
+    <p>
+        The ZIP file contains the following files:
+    </p>
+
+    <div class="evidence-grid">
+
+        <div class="evidence-item">
+            📄 salary_revision.pdf
+        </div>
+
+        <div class="evidence-item suspicious">
+            ⚠ update.exe
+        </div>
+
+    </div>
+
+    <div class="notes-box">
+
+        <h3>🔍 Forensic Observation</h3>
+
+        <p>
+            The archive contains an executable file
+            named <b>update.exe</b>.
+        </p>
+
+        <p>
+            Salary documents are usually PDF files.
+            The presence of an executable is unusual.
+        </p>
+
+    </div>
+
+    <a href="/laptop">
+
+        <button class="start-btn">
+
+            💻 Examine Employee Laptop
+
+        </button>
+
+    </a>
+
+</div>
+
+{% endblock %}
